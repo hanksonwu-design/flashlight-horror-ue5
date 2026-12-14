@@ -1,0 +1,6 @@
+{
+ "used_with_nanite": "True",
+ "used_with_skeletal_mesh": "False",
+ "used_with_static_lighting": "False",
+ "mi_parent": "/Game/Materials/M_Prop.M_Prop"
+}

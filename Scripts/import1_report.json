@@ -1,0 +1,637 @@
+{
+ "tex": [],
+ "ies": [],
+ "audio": [],
+ "models": {
+  "desk": [
+   "/Game/Models/Desk/desk_basecolor.desk_basecolor",
+   "/Game/Models/Desk/desk_normal.desk_normal",
+   "/Game/Models/Desk/desk_roughness.desk_roughness",
+   "/Game/Models/Desk/desk_metallic.desk_metallic",
+   "/Game/Models/Desk/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "/Game/Models/Desk/desk.desk"
+  ],
+  "fusebox": [
+   "/Game/Models/Fusebox/fusebox_basecolor.fusebox_basecolor",
+   "/Game/Models/Fusebox/fusebox_normal.fusebox_normal",
+   "/Game/Models/Fusebox/fusebox_roughness.fusebox_roughness",
+   "/Game/Models/Fusebox/fusebox_metallic.fusebox_metallic",
+   "/Game/Models/Fusebox/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "/Game/Models/Fusebox/fusebox.fusebox"
+  ],
+  "shelf": [
+   "/Game/Models/Shelf/shelf_basecolor.shelf_basecolor",
+   "/Game/Models/Shelf/shelf_normal.shelf_normal",
+   "/Game/Models/Shelf/shelf_roughness.shelf_roughness",
+   "/Game/Models/Shelf/shelf_metallic.shelf_metallic",
+   "/Game/Models/Shelf/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "/Game/Models/Shelf/shelf.shelf"
+  ],
+  "flashlight": [
+   "/Game/Models/Flashlight/flashlight_basecolor.flashlight_basecolor",
+   "/Game/Models/Flashlight/flashlight_normal.flashlight_normal",
+   "/Game/Models/Flashlight/flashlight_roughness.flashlight_roughness",
+   "/Game/Models/Flashlight/flashlight_metallic.flashlight_metallic",
+   "/Game/Models/Flashlight/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "/Game/Models/Flashlight/flashlight.flashlight"
+  ],
+  "ghost": [
+   "/Game/Models/Ghost/ghost_basecolor.ghost_basecolor",
+   "/Game/Models/Ghost/ghost_normal.ghost_normal",
+   "/Game/Models/Ghost/ghost_roughness.ghost_roughness",
+   "/Game/Models/Ghost/ghost_metallic.ghost_metallic",
+   "/Game/Models/Ghost/ghost_Skeleton.ghost_Skeleton",
+   "/Game/Models/Ghost/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "/Game/Models/Ghost/ghost.ghost",
+   "/Game/Models/Ghost/ghost_PhysicsAsset.ghost_PhysicsAsset",
+   "/Game/Models/Ghost/ghostwalk.ghostwalk",
+   "/Game/Models/Ghost/ghostidle.ghostidle"
+  ]
+ },
+ "inventory": [
+  {
+   "path": "/Game/Audio/S_ambience.S_ambience",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_door_creak.S_door_creak",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_drone.S_drone",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_escape.S_escape",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_flash_click.S_flash_click",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_footsteps.S_footsteps",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_ghost_breath.S_ghost_breath",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_ghost_steps.S_ghost_steps",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_heartbeat.S_heartbeat",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_jumpscare.S_jumpscare",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_light_hum.S_light_hum",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_pickup.S_pickup",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_power_on.S_power_on",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_reload.S_reload",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Audio/S_unlock.S_unlock",
+   "class": "SoundWave"
+  },
+  {
+   "path": "/Game/Maps/Main.Main",
+   "class": "World"
+  },
+  {
+   "path": "/Game/Models/Desk/desk.desk",
+   "class": "StaticMesh",
+   "min": [
+    -26.422119140625,
+    -50.000003814697266,
+    -1.0768438869490637e-06
+   ],
+   "max": [
+    26.422119140625,
+    49.999996185302734,
+    58.19091796875
+   ],
+   "tris": 8756,
+   "mats": [
+    "/Game/Models/Desk/tripo_mat_01a272e0.tripo_mat_01a272e0"
+   ]
+  },
+  {
+   "path": "/Game/Models/Desk/desk_basecolor.desk_basecolor",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Desk/desk_metallic.desk_metallic",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Desk/desk_normal.desk_normal",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  {
+   "path": "/Game/Models/Desk/desk_roughness.desk_roughness",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Desk/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "class": "MaterialInstanceConstant",
+   "parent": "/InterchangeAssets/Materials/FBXLegacyPhongSurfaceMaterial.FBXLegacyPhongSurfaceMaterial",
+   "texparams": {
+    "DiffuseColorMap": "/Game/Models/Desk/desk_basecolor.desk_basecolor",
+    "NormalMap": "/Game/Models/Desk/desk_normal.desk_normal",
+    "ShininessMap": "/Game/Models/Desk/desk_roughness.desk_roughness"
+   }
+  },
+  {
+   "path": "/Game/Models/Flashlight/flashlight.flashlight",
+   "class": "StaticMesh",
+   "min": [
+    -18.145751953125,
+    -50.0,
+    -1.920110207720427e-06
+   ],
+   "max": [
+    18.145751953125,
+    50.0,
+    43.6187744140625
+   ],
+   "tris": 4186,
+   "mats": [
+    "/Game/Models/Flashlight/tripo_mat_01a272e0.tripo_mat_01a272e0"
+   ]
+  },
+  {
+   "path": "/Game/Models/Flashlight/flashlight_basecolor.flashlight_basecolor",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Flashlight/flashlight_metallic.flashlight_metallic",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Flashlight/flashlight_normal.flashlight_normal",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  {
+   "path": "/Game/Models/Flashlight/flashlight_roughness.flashlight_roughness",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Flashlight/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "class": "MaterialInstanceConstant",
+   "parent": "/InterchangeAssets/Materials/FBXLegacyPhongSurfaceMaterial.FBXLegacyPhongSurfaceMaterial",
+   "texparams": {
+    "DiffuseColorMap": "/Game/Models/Flashlight/flashlight_basecolor.flashlight_basecolor",
+    "NormalMap": "/Game/Models/Flashlight/flashlight_normal.flashlight_normal",
+    "ShininessMap": "/Game/Models/Flashlight/flashlight_roughness.flashlight_roughness"
+   }
+  },
+  {
+   "path": "/Game/Models/Fusebox/fusebox.fusebox",
+   "class": "StaticMesh",
+   "min": [
+    -26.5350341796875,
+    -50.000003814697266,
+    9.684591759651084e-07
+   ],
+   "max": [
+    26.5350341796875,
+    50.0,
+    81.085205078125
+   ],
+   "tris": 7500,
+   "mats": [
+    "/Game/Models/Fusebox/tripo_mat_01a272e0.tripo_mat_01a272e0"
+   ]
+  },
+  {
+   "path": "/Game/Models/Fusebox/fusebox_basecolor.fusebox_basecolor",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Fusebox/fusebox_metallic.fusebox_metallic",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Fusebox/fusebox_normal.fusebox_normal",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  {
+   "path": "/Game/Models/Fusebox/fusebox_roughness.fusebox_roughness",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Fusebox/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "class": "MaterialInstanceConstant",
+   "parent": "/InterchangeAssets/Materials/FBXLegacyPhongSurfaceMaterial.FBXLegacyPhongSurfaceMaterial",
+   "texparams": {
+    "DiffuseColorMap": "/Game/Models/Fusebox/fusebox_basecolor.fusebox_basecolor",
+    "NormalMap": "/Game/Models/Fusebox/fusebox_normal.fusebox_normal",
+    "ShininessMap": "/Game/Models/Fusebox/fusebox_roughness.fusebox_roughness"
+   }
+  },
+  {
+   "path": "/Game/Models/Ghost/ghost.ghost",
+   "class": "SkeletalMesh",
+   "origin": [
+    -1.9073486328125e-06,
+    9.5367431640625e-07,
+    50.000016009595356
+   ],
+   "extent": [
+    11.216733932495117,
+    22.802733421325684,
+    50.0000221373773
+   ],
+   "mats": [
+    "/Game/Models/Ghost/tripo_mat_01a272e0.tripo_mat_01a272e0"
+   ],
+   "skeleton": "/Game/Models/Ghost/ghost_Skeleton.ghost_Skeleton"
+  },
+  {
+   "path": "/Game/Models/Ghost/ghost_basecolor.ghost_basecolor",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Ghost/ghost_metallic.ghost_metallic",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Ghost/ghost_normal.ghost_normal",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  {
+   "path": "/Game/Models/Ghost/ghost_PhysicsAsset.ghost_PhysicsAsset",
+   "class": "PhysicsAsset"
+  },
+  {
+   "path": "/Game/Models/Ghost/ghost_roughness.ghost_roughness",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Ghost/ghost_Skeleton.ghost_Skeleton",
+   "class": "Skeleton"
+  },
+  {
+   "path": "/Game/Models/Ghost/ghostidle.ghostidle",
+   "class": "AnimSequence",
+   "len": 15.333333015441895,
+   "frames": 368
+  },
+  {
+   "path": "/Game/Models/Ghost/ghostwalk.ghostwalk",
+   "class": "AnimSequence",
+   "len": 2.3333332538604736,
+   "frames": 56
+  },
+  {
+   "path": "/Game/Models/Ghost/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "class": "MaterialInstanceConstant",
+   "parent": "/InterchangeAssets/Materials/FBXLegacyPhongSurfaceMaterial.FBXLegacyPhongSurfaceMaterial",
+   "texparams": {
+    "DiffuseColorMap": "/Game/Models/Ghost/ghost_basecolor.ghost_basecolor",
+    "NormalMap": "/Game/Models/Ghost/ghost_normal.ghost_normal",
+    "ShininessMap": "/Game/Models/Ghost/ghost_roughness.ghost_roughness"
+   }
+  },
+  {
+   "path": "/Game/Models/Shelf/shelf.shelf",
+   "class": "StaticMesh",
+   "min": [
+    -13.07830810546875,
+    -32.821659088134766,
+    1.2984822888029157e-06
+   ],
+   "max": [
+    13.07830810546875,
+    32.821651458740234,
+    100.0
+   ],
+   "tris": 16076,
+   "mats": [
+    "/Game/Models/Shelf/tripo_mat_01a272e0.tripo_mat_01a272e0"
+   ]
+  },
+  {
+   "path": "/Game/Models/Shelf/shelf_basecolor.shelf_basecolor",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Shelf/shelf_metallic.shelf_metallic",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Shelf/shelf_normal.shelf_normal",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  {
+   "path": "/Game/Models/Shelf/shelf_roughness.shelf_roughness",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Models/Shelf/tripo_mat_01a272e0.tripo_mat_01a272e0",
+   "class": "MaterialInstanceConstant",
+   "parent": "/InterchangeAssets/Materials/FBXLegacyPhongSurfaceMaterial.FBXLegacyPhongSurfaceMaterial",
+   "texparams": {
+    "DiffuseColorMap": "/Game/Models/Shelf/shelf_basecolor.shelf_basecolor",
+    "NormalMap": "/Game/Models/Shelf/shelf_normal.shelf_normal",
+    "ShininessMap": "/Game/Models/Shelf/shelf_roughness.shelf_roughness"
+   }
+  },
+  {
+   "path": "/Game/Tex/flashlight.flashlight",
+   "class": "TextureLightProfile",
+   "size": [
+    256,
+    256
+   ],
+   "comp": "<TextureCompressionSettings.TC_HDR_COMPRESSED: 10>"
+  },
+  {
+   "path": "/Game/Tex/T_keyart.T_keyart",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1152
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Tex/T_mark1.T_mark1",
+   "class": "Texture2D",
+   "size": [
+    512,
+    512
+   ],
+   "comp": "<TextureCompressionSettings.TC_GRAYSCALE: 3>"
+  },
+  {
+   "path": "/Game/Tex/T_mark2.T_mark2",
+   "class": "Texture2D",
+   "size": [
+    512,
+    512
+   ],
+   "comp": "<TextureCompressionSettings.TC_GRAYSCALE: 3>"
+  },
+  {
+   "path": "/Game/Tex/T_mark3.T_mark3",
+   "class": "Texture2D",
+   "size": [
+    512,
+    512
+   ],
+   "comp": "<TextureCompressionSettings.TC_GRAYSCALE: 3>"
+  },
+  {
+   "path": "/Game/Tex/T_photo_D.T_photo_D",
+   "class": "Texture2D",
+   "size": [
+    512,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Tex/T_plaster_D.T_plaster_D",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Tex/T_plaster_N.T_plaster_N",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  {
+   "path": "/Game/Tex/T_plaster_R.T_plaster_R",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_MASKS: 2>"
+  },
+  {
+   "path": "/Game/Tex/T_portrait_D.T_portrait_D",
+   "class": "Texture2D",
+   "size": [
+    512,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Tex/T_rug_D.T_rug_D",
+   "class": "Texture2D",
+   "size": [
+    1024,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Tex/T_terrazzo_D.T_terrazzo_D",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Tex/T_terrazzo_N.T_terrazzo_N",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  {
+   "path": "/Game/Tex/T_terrazzo_R.T_terrazzo_R",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_MASKS: 2>"
+  },
+  {
+   "path": "/Game/Tex/T_wallpaper_D.T_wallpaper_D",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Tex/T_wallpaper_N.T_wallpaper_N",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  {
+   "path": "/Game/Tex/T_wallpaper_R.T_wallpaper_R",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    1024
+   ],
+   "comp": "<TextureCompressionSettings.TC_MASKS: 2>"
+  },
+  {
+   "path": "/Game/Tex/T_wood_D.T_wood_D",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+  },
+  {
+   "path": "/Game/Tex/T_wood_N.T_wood_N",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+  },
+  {
+   "path": "/Game/Tex/T_wood_R.T_wood_R",
+   "class": "Texture2D",
+   "size": [
+    2048,
+    2048
+   ],
+   "comp": "<TextureCompressionSettings.TC_MASKS: 2>"
+  }
+ ]
+}
